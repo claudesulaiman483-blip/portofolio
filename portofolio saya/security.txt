@@ -1,2 +1,0 @@
-Kontak keamanan: [GANTI: email publik untuk laporan keamanan]
-Kebijakan: Laporkan kerentanan secara bertanggung jawab dan jangan menyertakan data pribadi orang lain.
