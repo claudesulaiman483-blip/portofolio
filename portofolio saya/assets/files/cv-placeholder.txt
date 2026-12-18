@@ -1,0 +1,39 @@
+﻿CURRICULUM VITAE
+
+CLAUDE 
+Mahasiswa Informatika | Nganjuk, Indonesia
+0813-4590-1234 | de456@GMAIL.COM | 
+Target: Magang IT / Volunteer IT
+
+RINGKASAN PROFIL
+Mahasiswa semester 1 Informatika yang tertarik pada pengembangan web, pemrograman, jaringan komputer, dan sistem server. Sedang membangun dasar HTML, CSS, JavaScript, serta Python melalui proyek belajar dan proyek mandiri. Siap belajar, menerima masukan, dan berkontribusi dalam tim pada kesempatan magang atau volunteer IT.
+
+PENDIDIKAN
+Universitas Trunodjoyo Madura — S1 Teknik Informatika, Semester 1
+2026 – Sekarang
+SMAN 1 Sukomoro — IPS, lulus 2026 
+
+PROYEK TEKNIS
+Sistem Tandon Air Pintar 
+Mengembangkan konsep sistem untuk membantu pemantauan tandon di hunian bersama, mengurangi risiko air meluap, serta mendukung penghematan air atau listrik. Kontribusi, fitur, dan hasil uji: [Lengkapi berdasarkan pekerjaan yang benar-benar dilakukan].
+
+Analisis Paket Produk/Makanan dengan Himpunan — Python
+Menerapkan operasi himpunan, prinsip inklusi-eksklusi, dan himpunan kuasa pada contoh data menu serta belanja harian melalui perhitungan manual dan program Python.
+
+Latihan Pengalamatan IP 
+Mempelajari pengalamatan IP dan melakukan pengecekan konektivitas untuk mengakses web tertentu.
+
+PENGALAMAN ORGANISASI DAN KEPANITIAAN
+Koordinator PDD, Ekstrakurikuler Pramuka — SMAN 1 Sukommoro, 2023 - 2026
+
+Kontributor Editing Video, Organisasi Daerah Kencana — 2026
+Mengerjakan editing video untuk YouTube/PDD dan mendukung dokumentasi organisasi. Jumlah konten atau kegiatan: [Isi jika diketahui].
+
+Peserta, English Club — SMAN 1 Sukomoro, 2026
+
+KETERAMPILAN TEKNIS
+HTML, CSS, JavaScript, Python (dasar); dasar jaringan komputer dan pengalamatan IP; pengenalan Arduino dan perakitan LED; Microsoft Excel; editing video. Tambahkan Git/GitHub atau VS Code hanya jika pernah digunakan.
+
+SERTIFIKASI DAN PRESTASI
+Juara 3 Jota Joti 2025
+Peserta Pramuka Garuda 2026
